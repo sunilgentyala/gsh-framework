@@ -5,14 +5,14 @@
 # Governed Security Hunting (GSH) Framework
 
 [![CI](https://github.com/sunilgentyala/gsh-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/sunilgentyala/gsh-framework/actions/workflows/ci.yml)
-[![License](https://img.shields.io/github/license/sunilgentyala/gsh-framework)](LICENSE)
+[![License](https://badgen.net/github/license/sunilgentyala/gsh-framework)](LICENSE)
 [![Version](https://img.shields.io/badge/version-1.9.0-brightgreen)](https://github.com/sunilgentyala/gsh-framework)
 [![Paper](https://img.shields.io/badge/paper-in%20preparation-lightgrey)](https://github.com/sunilgentyala/gsh-framework#research)
 [![Website](https://img.shields.io/badge/website-live-blue)](https://sunilgentyala.github.io/gsh-framework/)
 [![MITRE ATLAS](https://img.shields.io/badge/MITRE-ATLAS-red)](https://atlas.mitre.org/)
 [![NIST CSF](https://img.shields.io/badge/NIST-CSF%202.0-blue)](https://www.nist.gov/cyberframework)
-[![Stars](https://img.shields.io/github/stars/sunilgentyala/gsh-framework?style=social)](https://github.com/sunilgentyala/gsh-framework/stargazers)
-[![Forks](https://img.shields.io/github/forks/sunilgentyala/gsh-framework?style=social)](https://github.com/sunilgentyala/gsh-framework/network/members)
+[![Stars](https://badgen.net/github/stars/sunilgentyala/gsh-framework?color=yellow)](https://github.com/sunilgentyala/gsh-framework/stargazers)
+[![Forks](https://badgen.net/github/forks/sunilgentyala/gsh-framework?color=blue)](https://github.com/sunilgentyala/gsh-framework/network/members)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21384588.svg)](https://doi.org/10.5281/zenodo.21384588)
 
 **Author:** Sunil Gentyala, IEEE Senior Member | Lead Cybersecurity and AI Security Consultant, HCLTech
