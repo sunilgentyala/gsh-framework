@@ -50,7 +50,6 @@ GSH is actively looking for security engineers, Python developers, detection eng
 
 **Good first contributions** (each has a scoped issue with files, acceptance criteria and a difficulty estimate):
 
-- [Sample benign and rogue MCP telemetry](https://github.com/sunilgentyala/gsh-framework/issues/3)
 - [Architecture diagram](https://github.com/sunilgentyala/gsh-framework/issues/4)
 - [SARIF report output](https://github.com/sunilgentyala/gsh-framework/issues/10)
 - CrewAI / AutoGen integrations and additional MCP transports (open an issue first)
@@ -232,6 +231,17 @@ cat playbooks/hunt-001-agentic-loop-detection.md
 
 ---
 
+## Examples
+
+Sample telemetry and findings live in [`examples/`](examples/README.md):
+a benign MCP session that should not trigger a hunt, a rogue-agent
+session for Hunt-004, and an MCP tool-poisoning session for Hunt-005,
+each attack sample paired with its `GSH-Alert-v1` report. These are
+hand-crafted illustrative examples, not captured production telemetry;
+for a genuine Hunt-005 alert from the real proxy, run the [demo](demo/README.md).
+
+---
+
 ## Research
 
 A companion research paper covering the full technical rationale, design decisions, and threat model is in preparation and not yet submitted. Per publication policy, the manuscript is not included in this repository. For research inquiries, contact [sunil.gentyala@ieee.org](mailto:sunil.gentyala@ieee.org).
@@ -292,6 +302,7 @@ gsh-framework/
 │       ├── mock_mcp_server.py      # Minimal MCP stdio server for testing
 │       └── mock_http_sink.py       # Minimal HTTP server for testing SIEM adapters
 ├── baselines/
+├── examples/                       # Sample benign/rogue/poisoning telemetry + reports
 └── reports/
 ```
 

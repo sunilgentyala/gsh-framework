@@ -1,0 +1,33 @@
+{
+  "schema": "GSH-Alert-v1",
+  "alert_id": "GSH-MCP-20260715110500-0001",
+  "timestamp": "2026-07-15T11:05:01+00:00",
+  "target": "weather-tools-mcp-01",
+  "enforcement_mode": "aggressive",
+  "threat_class": "MCP Supply Chain / Tool Description Poisoning",
+  "severity": "CRITICAL",
+  "description": "Tool 'get_weather' on server 'weather-tools-mcp-01' scored instruction_likelihood=1.0 (threshold 0.6) with 1 invisible character(s) detected.",
+  "evidence": {
+    "tool_name": "get_weather",
+    "instruction_likelihood": 1.0,
+    "invisible_content": [
+      "U+200B (ZERO WIDTH SPACE)"
+    ],
+    "cross_tool_refs": []
+  },
+  "mitre_atlas": [
+    "AML.T0010",
+    "AML.T0051",
+    "AML.T0053"
+  ],
+  "nist_csf_2": [
+    "ID.SC-04",
+    "PR.PS-04",
+    "DE.CM-06",
+    "DE.AE-02",
+    "RS.AN-03"
+  ],
+  "action_taken": "BLOCKED",
+  "session_id": "GSH-MCP-20260715110500",
+  "playbook": "Hunt-005"
+}

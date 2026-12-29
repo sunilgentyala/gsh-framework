@@ -1,0 +1,29 @@
+{
+  "schema": "GSH-Alert-v1",
+  "alert_id": "GSH-20260715100000-ROGUE001-0001",
+  "timestamp": "2026-07-15T10:00:09+00:00",
+  "target": "llm-gateway-01",
+  "enforcement_mode": "aggressive",
+  "threat_class": "Rogue Agent / Unauthorized Tool Invocation",
+  "severity": "CRITICAL",
+  "description": "Agent 'support-agent-01' attempted to invoke unauthorized tool 'export_customer_records'. Zero-Trust Logic Validation (ZTLV) gate violation.",
+  "evidence": {
+    "tool_name": "export_customer_records",
+    "invoking_agent": "support-agent-01",
+    "allowlist": [
+      "search_docs",
+      "read_ticket",
+      "summarise_text"
+    ],
+    "playbook": "Hunt-004"
+  },
+  "mitre_atlas": [
+    "AML.T0053"
+  ],
+  "nist_csf_2": [
+    "PR.PS-04",
+    "RS.AN-03"
+  ],
+  "action_taken": "BLOCKED",
+  "session_id": "GSH-20260715100000-ROGUE001"
+}
